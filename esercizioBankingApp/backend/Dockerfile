@@ -7,7 +7,7 @@ RUN git clone https://github.com/mmenapace/SomeBankingApp .
 WORKDIR /app/backend
 #tra i requirements manca fastapi, lo aggiungo a parte
 RUN pip install --no-cache-dir fastapi
-RUN pip install -r requirements.txt 
+RUN pip install --no-cache-dir -r requirements.txt
 #-r con pip install specifica di installare dalla lista di requirements
 
 EXPOSE 8000

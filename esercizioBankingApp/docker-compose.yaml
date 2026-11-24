@@ -17,6 +17,7 @@ services:
     depends_on:
       - frontend
       - backend
-
+    restart: on-failure
+    #restart: on-failure aggiunto perchè a volte si verificavano delle race condition che facevano uscire il proxy con codice 1, come se non funzionasse il backend
 #NB: prima di fare docker-compose up devo avere già le immagini buildate, perchè sto facendo docker compose a partire da immagini già buildate e non a partire dai dockerfile
 
