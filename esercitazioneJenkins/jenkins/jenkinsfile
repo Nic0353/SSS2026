@@ -1,0 +1,20 @@
+pipeline{
+    agent any
+    stages{
+        stage('Checkout'){
+            steps{
+                checkout scm
+            }
+        }
+        stage('build frontend'){
+            steps{
+                sh 'docker build -t frontend -f frontend/Dockerfile' 
+            }
+        }
+        stage('build backend'){
+            steps{
+                sh 'docker build -t backend -f backend/Dockerfile'
+            }
+        }
+    }
+}
