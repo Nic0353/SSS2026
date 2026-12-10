@@ -8,12 +8,12 @@ pipeline{
         }
         stage('build frontend'){
             steps{
-                sh 'docker build -t frontend -f frontend/Dockerfile .' 
+                sh 'docker build -t frontend -f esercitazioneJenkins/frontend/Dockerfile .' 
             }
         }
         stage('build backend'){
             steps{
-                sh 'docker build -t backend -f backend/Dockerfile .'
+                sh 'docker build -t backend -f esercitazioneJenkins/backend/Dockerfile .'
             }
         }
     }
